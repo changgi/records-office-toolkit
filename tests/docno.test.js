@@ -153,7 +153,7 @@ describe('표에서 문서번호 뽑기', () => {
   it('펼치지 않으면 한 행에 모아 적는다', () => {
     const table = parseDelimited(sample);
     const res = extractTable(table, { idColumn: '철관리번호', explode: false });
-    const row = res.rows.find((r) => r.id === 'DA1367042');
+    const row = res.rows.find((r) => r.id === 'HB-A-102');
     expect(row.full.split(', ')).toHaveLength(3);
   });
 

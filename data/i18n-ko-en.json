@@ -67,7 +67,6 @@
   "500건": "500 max",
   "한 범위 펼침 상한": "per-range expansion limit",
   "문서번호 추출": "Document numbers",
-  "철관리번호 DA1367042": "file no. DA1367042",
   "원문 표기": "as written",
   "펼친 번호": "expanded",
   "기획행정담당관-351-92~94": "PlanningDiv-351-92~94",
@@ -201,7 +200,8 @@
   "대조 옵션": "Comparison options",
   "행 필터": "Row filter",
   "바닥글 링크": "Footer links",
-  "철관리번호 기록물건제목 구기록물문서번호 DA1367042 제19차 회의 속기록 기획행정담당관-351-92~94": "file no.  title  old document no.  DA1367042  meeting minutes  PlanningDiv-351-92~94",
   "김민수 이서연 박지훈": "Kim Min-su\nLee Seo-yeon\nPark Ji-hun",
-  "이서연 박지훈 한지우": "Lee Seo-yeon\nPark Ji-hun\nHan Ji-woo"
+  "이서연 박지훈 한지우": "Lee Seo-yeon\nPark Ji-hun\nHan Ji-woo",
+  "철관리번호 HB-A-102": "file no. HB-A-102",
+  "철관리번호 기록물건제목 구기록물문서번호 HB-A-102 제19차 회의 속기록 기획행정담당관-351-92~94": "file no.  title  old document no.  HB-A-102  meeting minutes  PlanningDiv-351-92~94"
 }
