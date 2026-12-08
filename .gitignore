@@ -8,3 +8,5 @@ snapshots/
 _engine_probe.mjs
 _t.mjs
 reports/*/shots/
+.vite/
+reports/*/shots/
