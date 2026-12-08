@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "generated_at": "2026-12-08 21:01:18 KST",
+    "version": "1.1.0",
+    "browser": "159.0.8154.6",
+    "python": "3.12.16",
+    "platform": "Linux-6.12.118-guest-1.2-x86_64-with-glibc2.41",
+    "viewports": {
+      "desktop": [
+        1920,
+        1080
+      ],
+      "mobile": [
+        390,
+        844
+      ]
+    },
+    "json_path": "/workspace/b6c/records-office-toolkit/reports/d17/20261208-210111-audit.json",
+    "md_path": "/workspace/b6c/records-office-toolkit/reports/d17/20261208-210111-audit.md",
+    "reference": "references/design-17-sites.md"
+  },
+  "sites": [
+    {
+      "url": "http://127.0.0.1:8181/index.html",
+      "label": "127.0.0.1:8181",
+      "desktop": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "kind": "desktop"
+        },
+        "url": "http://127.0.0.1:8181/index.html",
+        "label": "127.0.0.1:8181",
+        "status": null,
+        "navError": "Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8181/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8181/index.html\", waiting until \"domcontentloaded\"\n",
+        "metrics": {
+          "doc": {
+            "title": "",
+            "lang": "",
+            "url": "chrome-error://chromewebdata/",
+            "readyState": "complete",
+            "bodyHeight": 1080,
+            "pageHeight": 1080
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 1920,
+            "scrollW": 1920,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 16,
+            "bodySamples": 0,
+            "rootSize": 16,
+            "h1Size": 0,
+            "ratio": 0,
+            "h1Count": 0,
+            "h2Count": 0,
+            "h3Count": 0,
+            "h2Size": 0,
+            "h3Size": 0,
+            "h1Text": "",
+            "h1Texts": [],
+            "h2Text": "",
+            "h3Text": "",
+            "fontFamilies": [],
+            "fontFamilyCount": 0
+          },
+          "footer": {
+            "found": false,
+            "height": 0,
+            "links": 0,
+            "hasCopyright": false,
+            "hasSource": false,
+            "text": ""
+          },
+          "motion": {
+            "scanned": 0,
+            "transitioned": 0,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 0,
+            "compliant": 0,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": false,
+            "ctaInViewport": 0,
+            "ctaTexts": [],
+            "linksInViewport": 0
+          },
+          "depth": {
+            "bodyBgImage": false,
+            "layeredSections": 0,
+            "shadowCards": 0,
+            "gradientCount": 0,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 0,
+            "strokeWidths": []
+          },
+          "metaSeo": {
+            "icons": [],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "",
+            "ogUrl": "",
+            "ogImageWidth": "",
+            "ogImageHeight": "",
+            "ogTitle": "",
+            "twitterCard": "",
+            "twitterImage": "",
+            "canonical": "",
+            "canonicalCount": 0,
+            "themeColor": ""
+          },
+          "clipGuard": {
+            "html": "visible",
+            "body": "visible"
+          },
+          "tokens": {
+            "cssCustomProperties": 0
+          },
+          "sections": {
+            "sectionCount": 0,
+            "navCount": 0
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [
+          {
+            "url": "http://127.0.0.1:8181/index.html",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          },
+          {
+            "url": "http://127.0.0.1:8181/index.html",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          }
+        ],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": false,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 0,
+          "keyframes": 0,
+          "customProperties": 0
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 93
+        },
+        "faviconIco": {
+          "status": null,
+          "error": "APIRequestContext.get: connect ECONNREFUSED 127.0.0.1:8181\nCall log:\n  - → GET http://127.0.0.1:8181/favicon.ico\n    - u"
+        },
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "/workspace/b6c/records-office-toolkit/reports/d17/shots/127.0.0.1-8181-index.html-1920x1080.png",
+        "durationMs": 2684
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "kind": "mobile"
+        },
+        "url": "http://127.0.0.1:8181/index.html",
+        "label": "127.0.0.1:8181",
+        "status": null,
+        "navError": "Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8181/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8181/index.html\", waiting until \"domcontentloaded\"\n",
+        "metrics": {
+          "doc": {
+            "title": "",
+            "lang": "",
+            "url": "chrome-error://chromewebdata/",
+            "readyState": "complete",
+            "bodyHeight": 844,
+            "pageHeight": 844
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 390,
+            "scrollW": 390,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 16,
+            "bodySamples": 0,
+            "rootSize": 16,
+            "h1Size": 0,
+            "ratio": 0,
+            "h1Count": 0,
+            "h2Count": 0,
+            "h3Count": 0,
+            "h2Size": 0,
+            "h3Size": 0,
+            "h1Text": "",
+            "h1Texts": [],
+            "h2Text": "",
+            "h3Text": "",
+            "fontFamilies": [],
+            "fontFamilyCount": 0
+          },
+          "footer": {
+            "found": false,
+            "height": 0,
+            "links": 0,
+            "hasCopyright": false,
+            "hasSource": false,
+            "text": ""
+          },
+          "motion": {
+            "scanned": 0,
+            "transitioned": 0,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 0,
+            "compliant": 0,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 0,
+            "pass": 0,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": false,
+            "ctaInViewport": 0,
+            "ctaTexts": [],
+            "linksInViewport": 0
+          },
+          "depth": {
+            "bodyBgImage": false,
+            "layeredSections": 0,
+            "shadowCards": 0,
+            "gradientCount": 0,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 0,
+            "strokeWidths": []
+          },
+          "metaSeo": {
+            "icons": [],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "",
+            "ogUrl": "",
+            "ogImageWidth": "",
+            "ogImageHeight": "",
+            "ogTitle": "",
+            "twitterCard": "",
+            "twitterImage": "",
+            "canonical": "",
+            "canonicalCount": 0,
+            "themeColor": ""
+          },
+          "clipGuard": {
+            "html": "visible",
+            "body": "visible"
+          },
+          "tokens": {
+            "cssCustomProperties": 0
+          },
+          "sections": {
+            "sectionCount": 0,
+            "navCount": 0
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [
+          {
+            "url": "http://127.0.0.1:8181/index.html",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          },
+          {
+            "url": "http://127.0.0.1:8181/index.html",
+            "error": "net::ERR_CONNECTION_REFUSED"
+          }
+        ],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": false,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 0,
+          "keyframes": 0,
+          "customProperties": 0
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 91
+        },
+        "faviconIco": {
+          "status": null,
+          "error": "APIRequestContext.get: connect ECONNREFUSED 127.0.0.1:8181\nCall log:\n  - → GET http://127.0.0.1:8181/favicon.ico\n    - u"
+        },
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "/workspace/b6c/records-office-toolkit/reports/d17/shots/127.0.0.1-8181-index.html-390x844.png",
+        "durationMs": 2494
+      },
+      "scored": {
+        "criteria": [
+          {
+            "key": "overflow",
+            "name": "① 가로 넘침 0",
+            "ref": "Mobbin / BeUI",
+            "max": 20,
+            "score": 20,
+            "status": "pass",
+            "summary": "넘침 0px (390) · 넘침 0px (1920)",
+            "evidence": [
+              "1920px — 스크롤 폭 1920px / 뷰포트 1920px · 넘침 0px",
+              "390px — 스크롤 폭 390px / 뷰포트 390px · 넘침 0px"
+            ]
+          },
+          {
+            "key": "errors",
+            "name": "② 콘솔·페이지 오류 0",
+            "ref": "안정성",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "오류 0건 (1920 0 · 390 0)",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0"
+            ]
+          },
+          {
+            "key": "type",
+            "name": "③ 타이포 위계",
+            "ref": "Font in Logo / Recent Design",
+            "max": 15,
+            "score": 0.0,
+            "status": "fail",
+            "summary": "H1/본문 0.0:1 · H1 0개",
+            "evidence": [
+              "본문 16px · H1 0px → 비율 **0.0:1** (기준 1.6:1)",
+              "H1 0개 · H2 0개 · H3 0개",
+              "크기: H1 0.0px / H2 0.0px / H3 0.0px"
+            ]
+          },
+          {
+            "key": "footer",
+            "name": "④ 푸터 구조",
+            "ref": "Footer Design",
+            "max": 15,
+            "score": 0.0,
+            "status": "fail",
+            "summary": "푸터 없음",
+            "evidence": [
+              "`<footer>` / `[role=contentinfo]` 없음 — Footer Design 기준 미충족"
+            ]
+          },
+          {
+            "key": "motion",
+            "name": "⑤ 60fps·reduced-motion",
+            "ref": "60FPS / Motion in Design",
+            "max": 15,
+            "score": 8.0,
+            "status": "warn",
+            "summary": "reduced-motion 없음 · 레이아웃 트랜지션 0개",
+            "evidence": [
+              "`prefers-reduced-motion` CSS 없음 · 기능 반응 없음/미확인 (애니메이션 0개 → 0개)",
+              "레이아웃 속성 트랜지션 0개 (width·height·top·left 등 → GPU 비친화)",
+              "0.3초 초과 트랜지션 0개 · 정의된 @keyframes 0개"
+            ]
+          },
+          {
+            "key": "touch",
+            "name": "⑥ 터치 타겟",
+            "ref": "BeUI / Mobbin",
+            "max": 10,
+            "score": 0.0,
+            "status": "fail",
+            "summary": "44px 충족률 0.0% (0개)",
+            "evidence": [
+              "390px 상호작용 요소 0개 중 44px 미만 0개 (작은 타겟 0개 · 24~43px 0개) → 충족률 0.0%"
+            ]
+          },
+          {
+            "key": "contrast",
+            "name": "⑦ 명도 대비",
+            "ref": "WCAG AA",
+            "max": 10,
+            "score": 0.0,
+            "status": "fail",
+            "summary": "통과율 0.0% (0/0)",
+            "evidence": [
+              "검사 0개 · 통과 0개 (0.0%) · 미달 0개 · 판정불가(배경 이미지) 0개"
+            ]
+          }
+        ],
+        "total": 43.0,
+        "grade": "F",
+        "measured": true,
+        "max": 100,
+        "summary": {
+          "title": "",
+          "status": null,
+          "desktop": {
+            "overflowPx": 0,
+            "errors": 0,
+            "h1": "",
+            "bodyHeight": 1080,
+            "durationMs": 2684
+          },
+          "mobile": {
+            "overflowPx": 0,
+            "errors": 0,
+            "touchTotal": 0,
+            "durationMs": 2494
+          }
+        }
+      },
+      "gate": {
+        "checks": [
+          {
+            "key": "favicon",
+            "status": "fail",
+            "evidence": [
+              "`<link rel=icon>` 없음",
+              "`/favicon.ico` → HTTP None · 0B",
+              "→ 아이콘 링크 없음, `/favicon.ico` 도 없음 → 탭 아이콘 404"
+            ]
+          },
+          {
+            "key": "share_card",
+            "status": "fail",
+            "evidence": [
+              "og:image `(없음)` · og:image:width×height ?×?",
+              "og:url `(없음)` · canonical `(없음)` · twitter:card `(없음)`",
+              "og:image 없음 — 카톡·스레드·링크드인 공유가 빈 카드",
+              "canonical 없음"
+            ]
+          },
+          {
+            "key": "hydration",
+            "status": "pass",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0 · 하이드레이션 신호 없음"
+            ]
+          },
+          {
+            "key": "mobile_width",
+            "status": "pass",
+            "evidence": [
+              "로딩 중 최대 넘침 0px (t=0ms, 샘플 91) · settle 후 0px",
+              "`overflow-x` html=visible · body=visible"
+            ]
+          }
+        ],
+        "failed": 2,
+        "warned": 0,
+        "passed": 2,
+        "ok": false
+      },
+      "actions": [
+        {
+          "priority": "P1",
+          "title": "타이포 위계 강화 (현재 H1/본문 0:1)",
+          "detail": "H1을 `clamp(2.4rem, 4.2vw, 4rem)`, 섹션 제목 H2 `clamp(1.6rem, 2.4vw, 2.2rem)`, 본문 16~18px·`line-height:1.7`로 잡아 비율 1.6:1 이상 확보. H1은 페이지당 1개."
+        },
+        {
+          "priority": "P1",
+          "title": "푸터 3열 구조(링크·출처·저작권/버전) 보강",
+          "detail": "`<footer>`에 ① 서비스·문서·GitHub 링크 3개 이상 ② 데이터 출처(국가기록원·공공데이터 등) ③ `© 2026 창기` + `v1.0.0` + 최종 갱신일. 모바일에서는 1열 스택, 링크 높이 44px."
+        },
+        {
+          "priority": "P1",
+          "title": "prefers-reduced-motion 대응 + GPU 친화 트랜지션",
+          "detail": "`@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}` 추가. 레이아웃 속성 트랜지션 0개를 `transform`/`opacity`로 교체, 지속시간 150~250ms·`cubic-bezier(.2,.8,.2,1)` 유지."
+        },
+        {
+          "priority": "P1",
+          "title": "본문 명도 대비 4.5:1 확보",
+          "detail": "회색 본문은 `#5b6472` 이하로 어둡게, 이미지 위 텍스트는 스크림(`linear-gradient`) 또는 `text-shadow` 병행."
+        },
+        {
+          "priority": "P2",
+          "title": "모바일 터치 타겟 44×44px",
+          "detail": "44px 미만 0개. 버튼·아이콘 링크에 `min-height:44px; min-width:44px; display:inline-flex; align-items:center`, 칩 사이 간격 `gap:8px` 이상."
+        },
+        {
+          "priority": "P1",
+          "title": "히어로에 H1 + CTA 1개 이상 배치 (Landdding)",
+          "detail": "첫 화면(1080px) 안에 H1과 주 CTA(‘바로 체험하기’ 등)를 함께 두고, 부제는 1~2줄로 제한."
+        },
+        {
+          "priority": "P2",
+          "title": "배경 깊이감 2~3레이어 (Backgrounds Supply)",
+          "detail": "종이/한지 그라디언트 1겹 + 미세 노이즈(SVG turbulence, opacity .04) + 카드 그림자 1단계로 깊이를 만든다."
+        },
+        {
+          "priority": "P2",
+          "title": "디자인 토큰 정리 (Wonderlist)",
+          "detail": "`:root`에 `--ink/--paper/--brand/--line/--radius/--shadow/--space-*` 8개 이상 정의하고 컴포넌트가 참조하게 한다."
+        }
+      ]
+    }
+  ]
+}

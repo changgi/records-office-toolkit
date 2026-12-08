@@ -1,0 +1,14 @@
+{
+  "name": "Records Desk — 문서번호 추출 · 명단 대조",
+  "short_name": "Records Desk",
+  "description": "기록물 목록의 문서번호 추출·범위 펼치기와 명단 대조",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f6ef",
+  "theme_color": "#0a4a39",
+  "icons": [
+    { "src": "assets/favicon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

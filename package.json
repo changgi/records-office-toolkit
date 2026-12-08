@@ -1,0 +1,17 @@
+{
+  "name": "records-office-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "문서번호 추출·범위 펼치기·명단 대조 — 브라우저 안에서만 처리하는 기록물 사무 도구함",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "test:watch": "vitest",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}
