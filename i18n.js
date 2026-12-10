@@ -176,9 +176,17 @@
 "행 필터": "Row filter",
 "확인": "Check",
 "확인이 필요한 범위": "Ranges that need a check",
-"확인할 범위": "ranges to check"
+"확인할 범위": "ranges to check",
+"기록물건제목": "Item title",
+"기록물철제목": "File title",
+"구기록물문서번호": "Old doc. no.",
+"내용": "Content",
+"순번": "No.",
+"명단_대조.csv": "roster-comparison.csv",
+"문서번호_추출.csv": "document-numbers.csv",
+"확인: 없음": "check: none"
 };
-  var RULES = [["(\\d+)행을 읽어 (\\d+)행에서 (\\d+)건을 찾았습니다\\.", "g", "Read $1 rows · numbers in $2 · $3 expanded"], ["겹침 (\\d+)명 · A에만 (\\d+)명 · B에만 (\\d+)명 · 중복 (\\d+)명 · 오타 후보 (\\d+)쌍", "g", "$1 in both · $2 only in A · $3 only in B · $4 duplicates · $5 near matches"], ["A (\\d+)건 · B (\\d+)건", "g", "A $1 · B $2"], ["A (\\d+)행", "g", "A line $1"], ["B (\\d+)행", "g", "B line $1"], ["— 자동으로 펼치지 않았습니다\\.", "g", "— kept as written, not expanded."], ["(\\d+)행 · ", "g", "Row $1 · "], ["문서번호 추출 — 읽은 행 (\\d+) · 번호 있는 행 (\\d+) · 펼친 번호 (\\d+) · 확인할 범위 (\\d+)", "g", "Document numbers — $1 rows read · $2 with numbers · $3 expanded · $4 to check"]];
+  var RULES = [["(\\d+)행을 읽어 (\\d+)행에서 (\\d+)건을 찾았습니다\\.", "g", "Read $1 rows · numbers in $2 · $3 expanded"], ["겹침 (\\d+)명 · A에만 (\\d+)명 · B에만 (\\d+)명 · 중복 (\\d+)명 · 오타 후보 (\\d+)쌍", "g", "$1 in both · $2 only in A · $3 only in B · $4 duplicates · $5 near matches"], ["A (\\d+)건 · B (\\d+)건", "g", "A $1 · B $2"], ["거리 (\\d+)", "g", "distance $1"], ["A (\\d+)행", "g", "A line $1"], ["B (\\d+)행", "g", "B line $1"], ["— 자동으로 펼치지 않았습니다\\.", "g", "— kept as written, not expanded."], ["(\\d+)행 · ", "g", "Row $1 · "], ["문서번호 추출 — 읽은 행 (\\d+) · 번호 있는 행 (\\d+) · 펼친 번호 (\\d+) · 확인할 범위 (\\d+)", "g", "Document numbers — $1 rows read · $2 with numbers · $3 expanded · $4 to check"]];
   var TITLE_EN = "Records Desk — document numbers and roster comparison";
   var META_EN = {"description": "Pull document numbers out of a records list, expand ranges like PlanningDiv-351-92~94 into single numbers, and compare two rosters after normalising spacing, width and marks. Tables and names never leave the browser.", "og:title": "Machines pull the numbers, people check them", "og:description": "Expand document-number ranges · attach them to file numbers · compare rosters. Paste from Excel and get a table back. Nothing is sent.", "twitter:title": "Records Desk — document numbers and rosters", "twitter:description": "Extract document numbers, expand their ranges and find overlaps, gaps and duplicates between two rosters. Everything runs in the browser."};
   var SITE_CSS = "";

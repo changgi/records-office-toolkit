@@ -8,6 +8,16 @@ import {
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
+/* ?lang=en 이면 샘플 데이터·인원 명단도 영문판을 쓴다 — 화면 문구는 i18n.js 가 바꾸고,
+   여기서는 데이터 자체(열 이름·표본)를 영문으로 바꾼다. */
+const EN = (() => {
+  try {
+    const d = document.documentElement;
+    return (d.getAttribute('data-lang') || d.lang || 'ko') === 'en';
+  } catch (e) { return false; }
+})();
+const DATA = (ko, en) => (EN ? en : ko);
+
 const state = {
   table: null,
   result: null,
@@ -222,14 +232,14 @@ function runMatch() {
 async function loadSample() {
   const el = $('#extract-note');
   try {
-    const res = await fetch('data/sample-rows.tsv', { cache: 'no-store' });
+    const res = await fetch(DATA('data/sample-rows.tsv', 'data/sample-rows-en.tsv'), { cache: 'no-store' });
     if (!res.ok) throw new Error(String(res.status));
     $('#docno-input').value = await res.text();
     $('#opt-header').checked = true;
     $('#opt-explode').checked = true;
     const table = readTable();
     refreshColumns(table);
-    $('#id-col').value = '철관리번호';
+    $('#id-col').value = DATA('철관리번호', 'File no.');
     $('#search-col').value = '';
     runExtract();
     document.querySelector('#extract').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -241,7 +251,7 @@ async function loadSample() {
 async function loadLines() {
   const el = $('#extract-note');
   try {
-    const res = await fetch('data/sample-lines.txt', { cache: 'no-store' });
+    const res = await fetch(DATA('data/sample-lines.txt', 'data/sample-lines-en.txt'), { cache: 'no-store' });
     if (!res.ok) throw new Error(String(res.status));
     $('#docno-input').value = await res.text();
     $('#opt-header').checked = false;
@@ -254,8 +264,10 @@ async function loadLines() {
   }
 }
 
-const PEOPLE_A = ['김민수', '이서연', '박지훈', '최유진', '정다은', '홍 길동', '윤서준'];
-const PEOPLE_B = ['이서연', '박지훈', '한지우', '정다은', '최유진', '홍길동', '김민서'];
+const PEOPLE_A = DATA(['김민수', '이서연', '박지훈', '최유진', '정다은', '홍 길동', '윤서준'],
+  ['Minsu Kim', 'Seoyeon Lee', 'Jihun Park', 'Yujin Choi', 'Daeun Jung', 'Gildong Hong', 'Seojun Yun']);
+const PEOPLE_B = DATA(['이서연', '박지훈', '한지우', '정다은', '최유진', '홍길동', '김민서'],
+  ['Seoyeon Lee', 'Jihun Park', 'Jiwoo Han', 'Daeun Jung', 'Yujin Choi', 'Gildong Hong', 'Minseo Kim']);
 
 function loadPeople() {
   $('#list-a').value = PEOPLE_A.join('\n');
